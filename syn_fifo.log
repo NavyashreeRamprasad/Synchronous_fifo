@@ -1,0 +1,422 @@
+# End time: 21:28:21 on Apr 30,2026, Elapsed time: 0:02:35
+# Errors: 0, Warnings: 0
+# vsim -novopt -suppress 12110 tb -l syn_fifo.log "+testcase=CONCURRENT" 
+# Start time: 21:28:21 on Apr 30,2026
+# ** Warning: (vsim-8891) The -novopt option has no effect on this product. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Loading work.syn_fifo
+# testcase: ONCURRENT
+# NO TESTCASE PASSED
+# ** Note: $finish    : fifo_tb.v(146)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# 1
+# Break in Module tb at fifo_tb.v line 146
+do runfifo.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 21:29:40 on Apr 30,2026
+# vlog -reportprogress 300 fifo_tb.v 
+# -- Compiling module syn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 21:29:40 on Apr 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 21:29:46 on Apr 30,2026, Elapsed time: 0:01:25
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 tb -l syn_fifo.log "+testcase=CONCURRENT" 
+# Start time: 21:29:46 on Apr 30,2026
+# ** Warning: (vsim-8891) The -novopt option has no effect on this product. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Loading work.syn_fifo
+# testcase:ONCURRENT
+# NO TESTCASE PASSED
+# ** Note: $finish    : fifo_tb.v(146)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# 1
+# Break in Module tb at fifo_tb.v line 146
+do runfifo.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 21:33:24 on Apr 30,2026
+# vlog -reportprogress 300 fifo_tb.v 
+# -- Compiling module syn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 21:33:24 on Apr 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 21:33:32 on Apr 30,2026, Elapsed time: 0:03:46
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 tb -l syn_fifo.log "+testcase=CONCURRENT" 
+# Start time: 21:33:32 on Apr 30,2026
+# ** Warning: (vsim-8891) The -novopt option has no effect on this product. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Loading work.syn_fifo
+# testcase:CONCURRENT
+# NO TESTCASE PASSED
+# ** Note: $finish    : fifo_tb.v(146)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# 1
+# Break in Module tb at fifo_tb.v line 146
+do runfifo.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 21:34:11 on Apr 30,2026
+# vlog -reportprogress 300 fifo_tb.v 
+# -- Compiling module syn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 21:34:11 on Apr 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 21:34:18 on Apr 30,2026, Elapsed time: 0:00:46
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 tb -l syn_fifo.log "+testcase=CONCURRENT" 
+# Start time: 21:34:18 on Apr 30,2026
+# ** Warning: (vsim-8891) The -novopt option has no effect on this product. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Loading work.syn_fifo
+# testcase:CONCURRENT
+# NO TESTCASE PASSED
+# ** Note: $finish    : fifo_tb.v(146)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# 1
+# Break in Module tb at fifo_tb.v line 146
+do runfifo.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 21:36:37 on Apr 30,2026
+# vlog -reportprogress 300 fifo_tb.v 
+# -- Compiling module syn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 21:36:37 on Apr 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 21:36:42 on Apr 30,2026, Elapsed time: 0:02:24
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 tb -l syn_fifo.log "+testcase=FULL" 
+# Start time: 21:36:42 on Apr 30,2026
+# ** Warning: (vsim-8891) The -novopt option has no effect on this product. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Loading work.syn_fifo
+# testcase:tcase=FULL
+# NO TESTCASE PASSED
+# ** Note: $finish    : fifo_tb.v(146)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# 1
+# Break in Module tb at fifo_tb.v line 146
+do runfifo.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 21:39:00 on Apr 30,2026
+# vlog -reportprogress 300 fifo_tb.v 
+# -- Compiling module syn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 21:39:00 on Apr 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 21:39:06 on Apr 30,2026, Elapsed time: 0:02:24
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 tb -l syn_fifo.log "+testcase=FULL" 
+# Start time: 21:39:07 on Apr 30,2026
+# ** Warning: (vsim-8891) The -novopt option has no effect on this product. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Loading work.syn_fifo
+# testcase:FULL
+# ** Note: $finish    : fifo_tb.v(146)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# 1
+# Break in Module tb at fifo_tb.v line 146
+do runfifo.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 21:45:02 on Apr 30,2026
+# vlog -reportprogress 300 fifo_tb.v 
+# -- Compiling module syn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 21:45:02 on Apr 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 21:45:17 on Apr 30,2026, Elapsed time: 0:06:10
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 tb -l syn_fifo.log "+testcase=RESET" 
+# Start time: 21:45:17 on Apr 30,2026
+# ** Warning: (vsim-8891) The -novopt option has no effect on this product. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Loading work.syn_fifo
+# testcase:RESET
+# ** Note: $finish    : fifo_tb.v(146)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# 1
+# Break in Module tb at fifo_tb.v line 146
+do runfifo.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 21:48:51 on Apr 30,2026
+# vlog -reportprogress 300 fifo_tb.v 
+# -- Compiling module syn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 21:48:52 on Apr 30,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 21:48:59 on Apr 30,2026, Elapsed time: 0:03:42
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 tb -l syn_fifo.log "+testcase=EMPTY" 
+# Start time: 21:48:59 on Apr 30,2026
+# ** Warning: (vsim-8891) The -novopt option has no effect on this product. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Loading work.syn_fifo
+# testcase:EMPTY
+# ** Note: $finish    : fifo_tb.v(146)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# 1
+# Break in Module tb at fifo_tb.v line 146
+do runfifo.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:03:47 on Apr 30,2026
+# vlog -reportprogress 300 fifo_tb.v 
+# -- Compiling module syn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 22:03:47 on Apr 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 22:04:10 on Apr 30,2026, Elapsed time: 0:15:11
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 tb -l syn_fifo.log "+testcase=OVERFLOW" 
+# Start time: 22:04:10 on Apr 30,2026
+# ** Warning: (vsim-8891) The -novopt option has no effect on this product. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Loading work.syn_fifo
+# testcase:OVERFLOW
+# ** Note: $finish    : fifo_tb.v(146)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# 1
+# Break in Module tb at fifo_tb.v line 146
+do runfifo.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:11:47 on Apr 30,2026
+# vlog -reportprogress 300 fifo_tb.v 
+# -- Compiling module syn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 22:11:47 on Apr 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 22:11:55 on Apr 30,2026, Elapsed time: 0:07:45
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 tb -l syn_fifo.log "+testcase=UNDERFLOW" 
+# Start time: 22:11:55 on Apr 30,2026
+# ** Warning: (vsim-8891) The -novopt option has no effect on this product. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Loading work.syn_fifo
+# testcase:UNDERFLOW
+# ** Note: $finish    : fifo_tb.v(146)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# 1
+# Break in Module tb at fifo_tb.v line 146
+do runfifo.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:13:40 on Apr 30,2026
+# vlog -reportprogress 300 fifo_tb.v 
+# -- Compiling module syn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 22:13:40 on Apr 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 22:13:49 on Apr 30,2026, Elapsed time: 0:01:54
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 tb -l syn_fifo.log "+testcase=CONCURRENT" 
+# Start time: 22:13:49 on Apr 30,2026
+# ** Warning: (vsim-8891) The -novopt option has no effect on this product. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Loading work.syn_fifo
+# testcase:CONCURRENT
+# NO TESTCASE PASSED
+# ** Note: $finish    : fifo_tb.v(146)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# 1
+# Break in Module tb at fifo_tb.v line 146
+do runfifo.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:19:51 on Apr 30,2026
+# vlog -reportprogress 300 fifo_tb.v 
+# -- Compiling module syn_fifo
+# -- Compiling module tb
+# ** Error: (vlog-13069) fifo_tb.v(16): near "syn_fifo": syntax error, unexpected IDENTIFIER, expecting ';' or ','.
+# ** Error: fifo_tb.v(140): (vlog-2730) Undefined variable: 'rd_delay'.
+# End time: 22:19:51 on Apr 30,2026, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+# ** Error: C:/intelFPGA/20.1/modelsim_ase/win32aloem/vlog failed.
+# Error in macro ./runfifo.do line 2
+# C:/intelFPGA/20.1/modelsim_ase/win32aloem/vlog failed.
+#     while executing
+# "vlog fifo_tb.v"
+do runfifo.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:20:22 on Apr 30,2026
+# vlog -reportprogress 300 fifo_tb.v 
+# -- Compiling module syn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 22:20:22 on Apr 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 22:20:42 on Apr 30,2026, Elapsed time: 0:06:53
+# Errors: 1, Warnings: 1
+# vsim -novopt -suppress 12110 tb -l syn_fifo.log "+testcase=CONCURRENT" 
+# Start time: 22:20:42 on Apr 30,2026
+# ** Warning: (vsim-8891) The -novopt option has no effect on this product. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Loading work.syn_fifo
+# testcase:CONCURRENT
+# NO TESTCASE PASSED
+# ** Note: $finish    : fifo_tb.v(151)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# 1
+# Break in Module tb at fifo_tb.v line 151
+do runfifo.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:25:08 on Apr 30,2026
+# vlog -reportprogress 300 fifo_tb.v 
+# -- Compiling module syn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 22:25:08 on Apr 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 22:25:15 on Apr 30,2026, Elapsed time: 0:04:33
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 tb -l syn_fifo.log "+testcase=CONCURRENT" 
+# Start time: 22:25:15 on Apr 30,2026
+# ** Warning: (vsim-8891) The -novopt option has no effect on this product. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Loading work.syn_fifo
+# testcase:CONCURRENT
+# NO TESTCASE PASSED
+# ** Note: $finish    : fifo_tb.v(153)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# 1
+# Break in Module tb at fifo_tb.v line 153
+do runfifo.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:25:57 on Apr 30,2026
+# vlog -reportprogress 300 fifo_tb.v 
+# -- Compiling module syn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 22:25:57 on Apr 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 22:26:04 on Apr 30,2026, Elapsed time: 0:00:49
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 tb -l syn_fifo.log "+testcase=CONCURRENT" 
+# Start time: 22:26:04 on Apr 30,2026
+# ** Warning: (vsim-8891) The -novopt option has no effect on this product. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Loading work.syn_fifo
+# testcase:CONCURRENT
+# ** Note: $finish    : fifo_tb.v(153)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# 1
+# Break in Module tb at fifo_tb.v line 153
+do runfifo.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:28:09 on Apr 30,2026
+# vlog -reportprogress 300 fifo_tb.v 
+# -- Compiling module syn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 22:28:09 on Apr 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 22:28:28 on Apr 30,2026, Elapsed time: 0:02:24
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 tb -l syn_fifo.log "+testcase=CONCURRENT" 
+# Start time: 22:28:28 on Apr 30,2026
+# ** Warning: (vsim-8891) The -novopt option has no effect on this product. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Loading work.syn_fifo
+# testcase:CONCURRENT
+# ** Note: $finish    : fifo_tb.v(155)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# 1
+# Break in Module tb at fifo_tb.v line 155
+do runfifo.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:37:01 on Apr 30,2026
+# vlog -reportprogress 300 fifo_tb.v 
+# -- Compiling module syn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 22:37:01 on Apr 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 22:37:38 on Apr 30,2026, Elapsed time: 0:09:10
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 tb -l syn_fifo.log "+testcase=CONCURRENT" 
+# Start time: 22:37:38 on Apr 30,2026
+# ** Warning: (vsim-8891) The -novopt option has no effect on this product. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Loading work.syn_fifo
+# testcase:CONCURRENT
+# ** Note: $finish    : fifo_tb.v(154)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# 1
+# Break in Module tb at fifo_tb.v line 154
+do runfifo.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 22:41:09 on Apr 30,2026
+# vlog -reportprogress 300 fifo_tb.v 
+# -- Compiling module syn_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 22:41:09 on Apr 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 22:41:15 on Apr 30,2026, Elapsed time: 0:03:37
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 tb -l syn_fifo.log "+testcase=CONCURRENT" 
+# Start time: 22:41:15 on Apr 30,2026
+# ** Warning: (vsim-8891) The -novopt option has no effect on this product. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Loading work.syn_fifo
+# testcase:CONCURRENT
+# ** Note: $finish    : fifo_tb.v(156)
+#    Time: 10 ns  Iteration: 0  Instance: /tb
+# 1
+# Break in Module tb at fifo_tb.v line 156
+# End time: 22:44:14 on Apr 30,2026, Elapsed time: 0:02:59
+# Errors: 0, Warnings: 1
